@@ -2,7 +2,7 @@
 # Central configuration for every awesome-humans repository. A repository
 # without its own .coderabbit.yaml uses this file. A repository that needs an
 # override adds one with `inheritance: true`, which merges onto this file.
-language: en-GB
+language: en-AU
 
 reviews:
   profile: chill
