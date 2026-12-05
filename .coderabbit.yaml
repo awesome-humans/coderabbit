@@ -14,9 +14,12 @@ reviews:
   high_level_summary: false
   in_progress_fortune: false
   auto_review:
+    # Greptile reviews each pull request when it opens, from the greptile.json
+    # in that repository. CodeRabbit reviews only when someone comments
+    # `@coderabbitai review`, so its free review limit is spent on request.
+    enabled: false
     drafts: false
-    # Renovate's pull requests only bump pins. Anyone can still ask for a
-    # review with `@coderabbitai review`.
+    # Renovate's pull requests only bump pins.
     ignore_usernames:
       - renovate[bot]
   path_filters:
