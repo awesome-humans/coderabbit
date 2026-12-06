@@ -1,6 +1,6 @@
 # Review instructions
 
-These instructions guide automated pull request reviews in this repository. The agent reviewer (currently CodeRabbit) reads them, and so can any other agent asked to review a pull request here.
+These instructions guide automated pull request reviews in this repository. The agent reviewer (currently Greptile, on trial until 2026-12-20) reads them, and so can any other agent asked to review a pull request here.
 
 This repository contains `.coderabbit.yaml`, the CodeRabbit configuration for every awesome-humans repository that doesn't have its own. CodeRabbit silently ignores an unknown key or a bad value, so a finding matters when it would change every repository's reviews without an error.
 
